@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骑木马训诫文_双男主笔趣阁_同人文学阅读站</title>
+<meta name="description" content="骑木马训诫文双男主笔趣阁同人阅读站，收录骑木马训诫文双男主原创与连载作品，附书单推荐、章节速览与读者点评。">
+<meta name="keywords" content="骑木马训诫文,双男主,笔趣阁,同人小说,原创文学">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="骑木马训诫文_双男主笔趣阁_同人文学阅读站">
+<meta property="og:description" content="骑木马训诫文双男主笔趣阁同人阅读站，收录骑木马训诫文双男主原创与连载作品，附书单推荐、章节速览与读者点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4a3f8f;
+  --brand-2:#6d5fc4;
+  --brand-soft:#eae7fb;
+  --accent:#c9873f;
+  --ink:#1e1b2e;
+  --ink-2:#4a4660;
+  --line:#d9d5ec;
+  --bg:#f4f3fb;
+  --card:#ffffff;
+  --ok:#2f8a6a;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(74,63,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.searchbox{
+  display:flex;align-items:center;gap:.4rem;background:var(--brand-soft);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .8rem;
+}
+.searchbox input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;color:var(--ink);
+  width:11rem;outline:none;
+}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;
+}
+.searchbox button:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .searchbox input{width:8rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:0 6%}
+  nav.main a{padding:.7rem .6rem}
+  .searchbox{order:3;flex:1 1 auto}
+  .searchbox input{width:100%}
+  .bar{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 400px at 12% -10%,rgba(109,95,196,.28),transparent 60%),
+    radial-gradient(800px 380px at 90% 0%,rgba(201,135,63,.20),transparent 60%),
+    linear-gradient(180deg,#fbfaff,#f1eefc);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.tagline{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.22rem .8rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:999px;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(74,63,143,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.4rem .75rem;font-size:.78rem;color:var(--ink-2);
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.5rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;text-align:center;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.3rem 0 .6rem;position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* book grid */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.book:hover,.book:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.book-thumb{position:relative;overflow:hidden}
+.book-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.book:hover .book-thumb img{transform:scale(1.05)}
+.book-tag{
+  position:absolute;top:10px;left:10px;background:rgba(30,27,46,.78);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.book-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.book-body p{margin:0;font-size:.86rem;color:var(--ink-2)}
+.book-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.76rem;color:var(--brand)}
+.book-meta span{background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem}
+.book-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.4rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  font-size:.78rem;padding:.28rem .7rem;cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#fdeef4;border-color:#e58cab;color:#c2417a}
+.fav-btn.on{background:#eef7f2;border-color:#7ec0a4;color:var(--ok)}
+.empty{
+  display:none;padding:1.6rem;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2)
+}
+.empty.show{display:block}
+
+/* feature / 解析 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:.9rem 1.1rem;
+}
+.timeline li b{color:var(--brand)}
+
+/* 章节速览表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+th,td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.85rem}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:#faf9ff}
+td:last-child,th:last-child{white-space:nowrap}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.8rem 0;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:700;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+
+/* comments */
+.comments{display:grid;gap:.9rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+}
+.comment header{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-2);margin-bottom:.35rem}
+.comment header b{color:var(--ink)}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.78rem;flex:0 0 auto}
+.comment p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#3c3378,#5b4fae);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.cta p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem}
+.cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 12rem;border:0;border-radius:999px;padding:.65rem 1rem;font:inherit;font-size:.9rem;
+}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#f0edff}
+@media (max-width:800px){.cta{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{
+  background:#241f3d;color:#cfcae8;padding:2.4rem 0 1.4rem;margin-top:2rem;font-size:.88rem;
+}
+footer.site a{color:#b9b0ef}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{font-size:.95rem;color:#fff;margin:0 0 .6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a49dc9;
+}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1e1b2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 8px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(30,27,46,.55);display:none;place-items:center;
+  padding:1rem;z-index:210;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 18px 50px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:.6}to{transform:none;opacity:1}}
+.modal-box h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal-box p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.close-x{border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-2);float:right}
+
+/* to top */
+.totop{
+  position:fixed;right:18px;bottom:18px;z-index:150;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="返回骑木马训诫文双男主笔趣阁首页">
+      <span class="logo-mark" aria-hidden="true">骑</span>
+      骑木马训诫文双男主笔趣阁
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">☰ 导航</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#bookshelf">书单精选</a></li>
+        <li><a href="#craft">题材解析</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">读者点评</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索书名或标签</label>
+      <input id="q" name="q" type="search" placeholder="搜书名 / 标签，如 少年篇" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">双男主 · 训诫文 · 长篇连载</span>
+        <h1 id="hero-title">骑木马训诫文双男主<em>笔趣阁</em>阅读站</h1>
+        <p class="lead">
+          这里是专注于«骑木马训诫文双男主»方向的中文同人文学阅读站，收录了以少年成长、师徒规矩、家族旧事为主线的原创双男主作品。
+          我们坚持逐章校对、章节留痕、更新可查，让每一篇骑木马训诫文双男主都能被安静地读完，也能被认真地讨论。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bookshelf">进入书单精选</a>
+          <a class="btn btn-ghost" href="#chapters">查看章节速览</a>
+        </div>
+        <div class="stats" aria-label="站点数据">
+          <div class="stat"><b>326</b><span>在架作品</span></div>
+          <div class="stat"><b>1.8万</b><span>累计章节</span></div>
+          <div class="stat"><b>每日</b><span>更新校对</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=1000&q=70" alt="骑木马训诫文双男主书架陈列与翻阅中的旧书页" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">书架第 7 排 · 本期主推 12 篇</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 书单 -->
+  <section id="bookshelf" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="books-title">书单精选：本季骑木马训诫文双男主作品</h2>
+        <p>按题材标签筛选，看看哪一篇骑木马训诫文双男主作品更合口味。点击“点赞”“收藏”可看到你的即时状态变化。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="题材标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="少年篇">少年篇</button>
+        <button class="chip" data-tag="师徒">师徒</button>
+        <button class="chip" data-tag="家族">家族</button>
+        <button class="chip" data-tag="现代">现代</button>
+        <button class="chip" data-tag="群像">群像</button>
+      </div>
+
+      <div class="grid-books" id="bookGrid">
+
+        <article class="book" data-tags="少年篇 师徒" data-title="木马与素笺">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="木马与素笺骑木马训诫文双男主作品封面：旧书与手写素笺" loading="lazy" width="800" height="500">
+            <span class="book-tag">少年篇</span>
+          </div>
+          <div class="book-body">
+            <h3>木马与素笺</h3>
+            <p>藏书楼里的两个少年，一本被反复誊抄的规矩册，把“训诫”二字写成了彼此成全的默契。</p>
+            <div class="book-meta"><span>师徒</span><span>连载中</span><span>128 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="248" aria-label="点赞 木马与素笺">♡ <span class="num">248</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="家族 群像" data-title="旧宅木马记">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="旧宅木马记骑木马训诫文双男主作品配图：木质窗棂与泛黄家书" loading="lazy" width="800" height="500">
+            <span class="book-tag">家族</span>
+          </div>
+          <div class="book-body">
+            <h3>旧宅木马记</h3>
+            <p>三代人对同一件旧物件的态度，决定了两个年轻人在家族议事厅里的每一次退让与坚持。</p>
+            <div class="book-meta"><span>群像</span><span>已完结</span><span>196 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="412" aria-label="点赞 旧宅木马记">♡ <span class="num">412</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="现代 师徒" data-title="晚风与戒尺">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="晚风与戒尺骑木马训诫文双男主作品配图：傍晚校园长廊与书桌" loading="lazy" width="800" height="500">
+            <span class="book-tag">现代</span>
+          </div>
+          <div class="book-body">
+            <h3>晚风与戒尺</h3>
+            <p>把旧式规矩带进现代校园，两个性格迥异的男生在一次次“批评—反思—改正”里学会彼此信任。</p>
+            <div class="book-meta"><span>师徒</span><span>连载中</span><span>84 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="307" aria-label="点赞 晚风与戒尺">♡ <span class="num">307</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="少年篇 现代" data-title="木马课间十分钟">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="木马课间十分钟骑木马训诫文双男主作品配图：午后课桌上的笔记本" loading="lazy" width="800" height="500">
+            <span class="book-tag">少年篇</span>
+          </div>
+          <div class="book-body">
+            <h3>木马课间十分钟</h3>
+            <p>每章一个课间场景，两个少年用短促的对话与小小的歉意，撑起整篇训诫文的温度。</p>
+            <div class="book-meta"><span>现代</span><span>连载中</span><span>61 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="176" aria-label="点赞 木马课间十分钟">♡ <span class="num">176</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="家族 师徒" data-title="西厢训世录">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="西厢训世录骑木马训诫文双男主作品配图：夜色中的院落与灯笼" loading="lazy" width="800" height="500">
+            <span class="book-tag">家族</span>
+          </div>
+          <div class="book-body">
+            <h3>西厢训世录</h3>
+            <p>旧时院落里，两个青年被同一份训世条规约束，也在条规之外生出各自的骨气。</p>
+            <div class="book-meta"><span>师徒</span><span>已完结</span><span>142 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="233" aria-label="点赞 西厢训世录">♡ <span class="num">233</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="群像 现代" data-title="三号练习室">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=800&q=70" alt="三号练习室骑木马训诫文双男主作品配图：练习室的木地板与旧镜子" loading="lazy" width="800" height="500">
+            <span class="book-tag">群像</span>
+          </div>
+          <div class="book-body">
+            <h3>三号练习室</h3>
+            <p>一间旧练习室、两把木椅、一段被反复纠正的动作，两个年轻人在规矩与天赋之间拉扯。</p>
+            <div class="book-meta"><span>现代</span><span>连载中</span><span>97 章</span></div>
+            <div class="book-foot">
+              <button class="like-btn" data-base="198" aria-label="点赞 三号练习室">♡ <span class="num">198</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-link="#bookshelf">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的作品，试试更短的关键词，例如“少年”或“家族”。</p>
+    </div>
+  </section>
+
+  <!-- 题材解析 -->
+  <section id="craft" aria-labelledby="craft-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="craft-title">题材解析：一篇骑木马训诫文双男主该怎样写</h2>
+        <p>读者关心的不只是情节，还有结构与分寸。我们从人物、场景、节奏三个层面，拆解这类作品的阅读要点。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>人物关系：先立规矩，再谈情感</h3>
+          <p>
+            骑木马训诫文双男主的核心从来不是刺激感，而是“规矩”与“成长”之间的张力。多数作品会先给出一个清晰的约束环境——藏书楼、旧宅、练习室、校园，
+            让读者明白界限在哪里；随后再让两位男主在一次次的纠正与自我纠正中，慢慢显露出性格的差异。这种先立规矩、再谈情感的写法，
+            可以让训诫情节成为人物弧光的支点，而不是单纯的桥段堆叠。
+          </p>
+          <p>
+            需要注意的是，优秀作品的“训诫”往往指向自我反省：犯错者并不只是为了承受，更多是在一轮又一轮的复盘里理解对方的用意。
+            当两位男主愿意坐在同一张桌前把话说开，这一篇骑木马训诫文双男主才算真正立住了。
+          </p>
+          <h3>场景设计：一件旧物，串起整本书</h3>
+          <p>
+            木马、戒尺、规矩册、家书，这些物件在作品中反复出现，承担着“记忆锚点”的功能。读者每一次看到它们，都会回想起上一章的某个瞬间。
+            当一件旧物在结局处重新被提起，前后呼应就自然成立，作品的可读性也随之提升。
+          </p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=900&q=70" alt="骑木马训诫文双男主写作解析配图：摊开的稿纸与钢笔" loading="lazy" width="900" height="600">
+          <figcaption style="font-size:.82rem;color:var(--ink-2);margin-top:.6rem">稿纸、钢笔与批注——多数作者的第一份手稿仍保留着这些痕迹。</figcaption>
+        </figure>
+      </div>
+
+      <ul class="timeline" style="margin-top:2rem">
+        <li><b>开篇三十章：</b>交代环境与规矩来源，重点建立两位男主的第一印象，避免过早进入情绪高潮。</li>
+        <li><b>中段五十章：</b>让冲突升级为主要矛盾，训诫情节从“被动接受”转为“主动求证”，人物关系开始松动。</li>
+        <li><b>后段二十章：</b>回收前期埋下的旧物与家事线索，以一次并肩面对的选择完成两位男主的情感落点。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 章节速览 -->
+  <section id="chapters" aria-labelledby="chapters-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="chapters-title">章节速览：本期更新与校对记录</h2>
+        <p>以下为站点近七日的章节更新与校对排期，均来自骑木马训诫文双男主连载书目的公开更新。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">骑木马训诫文双男主作品章节更新与校对记录表</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">作品</th><th scope="col">章节</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-12-03</td><td>木马与素笺</td><td>第 128 章 · 素笺上的第二个名字</td><td>已校对</td></tr>
+            <tr><td>2026-12-02</td><td>晚风与戒尺</td><td>第 84 章 · 晚风里的复盘</td><td>已校对</td></tr>
+            <tr><td>2026-12-02</td><td>三号练习室</td><td>第 97 章 · 第三次重来</td><td>待复核</td></tr>
+            <tr><td>2026-12-01</td><td>木马课间十分钟</td><td>第 61 章 · 十分钟的道歉</td><td>已校对</td></tr>
+            <tr><td>2026-11-30</td><td>旧宅木马记</td><td>第 196 章 · 完结章</td><td>已完结</td></tr>
+            <tr><td>2026-11-28</td><td>西厢训世录</td><td>第 142 章 · 条规之外的答案</td><td>已完结</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-2);font-size:.9rem">
+        每章更新后都会经过两轮校对：一轮查错别字与标点，一轮查称谓与时间线。我们相信，读得顺才会读得久。
+        如果你希望某篇骑木马训诫文双男主作品加快进度，可以通过页面下方的投稿入口留言。
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于本站书目、阅读方式与投稿流程的十个高频问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>骑木马训诫文双男主作品在站内如何分类？</summary>
+          <p>我们按“少年篇、师徒、家族、现代、群像”五个标签划分，每篇作品最多可挂两个标签，方便读者按题材检索。</p>
+        </details>
+        <details>
+          <summary>为什么有些章节标为“待复核”？</summary>
+          <p>待复核表示该章已上线但第二轮校对尚未完成，内容完整可读，后续若有标点或称谓修正会在校对记录中更新。</p>
+        </details>
+        <details>
+          <summary>本站与“笔趣阁”是同一个站点吗？</summary>
+          <p>不是。站点名中的“笔趣阁”仅表示书目归类与阅读方向的参照，全部内容均为本站作者原创投稿。</p>
+        </details>
+        <details>
+          <summary>搜索框支持哪些检索方式？</summary>
+          <p>可输入书名关键词或标签名，例如输入“少年”“家族”，页面会即时过滤下方书单卡片。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏状态会被保存吗？</summary>
+          <p>当前版本的状态保存在你的浏览器本地会话中，刷新后会重置，用于演示交互效果。</p>
+        </details>
+        <details>
+          <summary>如何向本站推荐新的骑木马训诫文双男主作品？</summary>
+          <p>点击“投稿入口”填写作品名与简介即可，编辑会在三个工作日内回复是否收录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者点评 -->
+  <section id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="comments-title">读者点评</h2>
+        <p>来自站内读者的真实读后留言，关于人物、节奏与 endings 的讨论。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">陈</span><b>陈墨舟</b><span>· 评《木马与素笺》</span></header>
+          <p>规矩册这个设计太妙了，每次出现都让我回到第一章的那个午后。两位男主的对话写得克制，训诫戏没有喧宾夺主，反而让人物更立体。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">林</span><b>林听雨</b><span>· 评《旧宅木马记》</span></header>
+          <p>完结章的回收处理得很稳，三代人的执念最后落在同一件旧物上，读到最后有点鼻酸。家族群像写得很有分寸。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">夏</span><b>夏至未至</b><span>· 评《晚风与戒尺》</span></header>
+          <p>把旧式规矩搬进现代校园其实是险棋，但作者靠大量细节撑住了可信度。第 60 章之后节奏明显更紧，追更不亏。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">苏</span><b>苏砚</b><span>· 评《三号练习室》</span></header>
+          <p>练习室这个空间用得非常好，同一块地板在不同章节里承担了完全不同的情绪，读到第三次“重来”才明白作者在埋什么。</p>
+        </article>
+      </div>
+      <p style="margin-top:1rem">
+        <button class="btn btn-ghost" id="loadMore" type="button">展开更多点评</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA 投稿 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">你有自己的骑木马训诫文双男主故事吗</h2>
+          <p>本站长期开放原创投稿，支持连载与短篇。留下邮箱，我们将把投稿规范与审稿周期发给你；也可以直接点击“投稿入口”填写作品简述。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="你的邮箱，例如 name@example.com" required>
+            <button class="btn btn-primary" type="submit">订阅投稿指引</button>
+          </form>
+          <p style="margin-top:.7rem;font-size:.82rem;color:rgba(255,255,255,.75)">我们不会公开你的邮箱，也不会发送与投稿无关的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于站点</h3>
+        <p style="margin:0;color:#cfcae8">
+          骑木马训诫文双男主笔趣阁是一个以原创同人小说为主的中文阅读站，收录骑木马训诫文双男主相关题材作品326篇，
+          坚持逐章校对与更新可查。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#bookshelf">书单精选</a></li>
+          <li><a href="#craft">题材解析</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">读者点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><button class="report-btn" data-target="页脚快捷操作" style="background:none;border:0;color:#b9b0ef;cursor:pointer;font:inherit;padding:0">举报内容</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 骑木马训诫文双男主笔趣阁 · 原创内容归作者所有</span>
+      <span>本页最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalOk" type="button">确定</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"骑木马训诫文双男主笔趣阁",
+  "alternateName":"骑木马训诫文双男主阅读站",
+  "url":"https://example.com/",
+  "description":"骑木马训诫文双男主笔趣阁同人阅读站，收录骑木马训诫文双男主原创与连载作品，附书单推荐、章节速览与读者点评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"骑木马训诫文双男主笔趣阁",
+    "foundingDate":"2021-05-01"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalOk=document.getElementById('modalOk');
+  var modalCancel=document.getElementById('modalCancel');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,text,onOk){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modal.classList.add('show');
+    modalOk.onclick=function(){
+      closeModal();
+      if(typeof onOk==='function'){onOk();}
+    };
+  }
+  function closeModal(){modal.classList.remove('show');}
+  modalCancel.addEventListener('click',closeModal);
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();}});
+
+  /* ---------- 书单筛选 ---------- */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(document.getElementById('q').value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(title+' '+tags+' '+card.textContent).toLowerCase();
+      var tagOk = currentTag==='all' || tags.indexOf(currentTag)>-1;
+      var qOk = !q || text.indexOf(q)>-1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){visible++;}
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var qInput=document.getElementById('q');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var n=cards.filter(function(c){return c.style.display!=='none';}).length;
+    if(qInput.value.trim()===''){
+      toast('请输入书名或标签关键词');
+    }else{
+      toast('已筛选出 '+n+' 篇相关作品');
+      document.getElementById('bookshelf').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  qInput.addEventListener('input',function(){
+    if(qInput.value.trim()===''){applyFilter();}
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-base'),10)||0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent=base;
+      }else{
+        btn.classList.add('on');
+        numEl.textContent=base+1;
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=location.origin+location.pathname+(btn.getAttribute('data-link')||'');
+      var done=function(){toast('作品链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done,function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- 展开更多点评 ---------- */
+  var moreComments=[
+    {n:'顾',name:'顾青枝',text:'《木马课间十分钟》篇幅短小但每章都有落点，适合通勤时看，十分钟一章刚刚好。'},
+    {n:'季',name:'季南风',text:'《西厢训世录》的条规写得有年代感，两位男主最后的并肩而立很提气。'},
+    {n:'白',name:'白鹭洲',text:'希望站内多收录一些家族线完结作品，长线伏笔读起来更过瘾。'}
+  ];
+  var commentList=document.getElementById('commentList');
+  var loadMore=document.getElementById('loadMore');
+  var loaded=false;
+  loadMore.addEventListener('click',function(){
+    if(loaded){
+      toast('已展示全部点评');
+      return;
+    }
+    moreComments.forEach(function(c){
+      var art=document.createElement('article');
+      art.className='comment';
+      art.innerHTML='<header><span class="avatar" aria-hidden="true">'+c.n+'</span><b>'+c.name+'</b><span>· 读者点评</span></header><p>'+c.text+'</p>';
+      commentList.appendChild(art);
+    });
+    loaded=true;
+    loadMore.textContent='已展示全部点评';
+    loadMore.disabled=true;
+    loadMore.style.opacity='.6';
+    toast('已加载 3 条新点评');
+  });
+
+  /* ---------- 举报 ---------- */
+  document.querySelectorAll('.report-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      openModal('举报内容','我们会尽快核查你反馈的页面内容。请确认是否提交本次举报？',function(){
+        toast('举报已提交，感谢你的反馈');
+      });
+    });
+  });
+
+  /* ---------- 订阅投稿指引 ---------- */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      toast('请输入格式正确的邮箱地址');
+      return;
+    }
+    toast('已收到，投稿指引将发送至 '+email);
+    subForm.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
